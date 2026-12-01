@@ -49,7 +49,7 @@ spec:
             - until nc -z -w2 valkey 6379; do echo "waiting for valkey"; sleep 2; done
       containers:
         - name: panel
-          image: ghcr.io/pterodactyl/panel:v1.15.2
+          image: ghcr.io/pterodactyl/panel:v1.15.3
           envFrom:
             - configMapRef:
                 name: panel-config
